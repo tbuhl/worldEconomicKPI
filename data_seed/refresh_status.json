@@ -1,376 +1,376 @@
 {
-  "checked_utc": "2026-12-19T13:24:44.479551+00:00",
+  "checked_utc": "2026-12-20T13:34:17.035575+00:00",
   "sources": [
     {
       "Source": "fred/UNRATE",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:48+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/SAHMREALTIME",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:48+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/ICSA",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:48+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/RSAFS",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:49+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/INDPRO",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:49+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/A191RL1Q225SBEA",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:49+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/PAYEMS",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:50+00:00",
+      "Checked UTC": "2026-12-20T13:33:19+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/JTSJOL",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:50+00:00",
+      "Checked UTC": "2026-12-20T13:33:19+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/PERMIT",
+      "Source": "fred/ICSA",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:56+00:00",
+      "Checked UTC": "2026-12-20T13:33:19+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/RECPROUSM156N",
+      "Source": "fred/PAYEMS",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:56+00:00",
+      "Checked UTC": "2026-12-20T13:33:19+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/UMCSENT",
+      "Source": "fred/INDPRO",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:57+00:00",
+      "Checked UTC": "2026-12-20T13:33:20+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/SAHMREALTIME",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:20+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/RSAFS",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:20+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/A191RL1Q225SBEA",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:20+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/CPIAUCSL",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:57+00:00",
+      "Checked UTC": "2026-12-20T13:33:27+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/PCEPILFE",
+      "Source": "fred/RECPROUSM156N",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:58+00:00",
+      "Checked UTC": "2026-12-20T13:33:27+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/UMCSENT",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:29+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/CPILFESL",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:23:59+00:00",
+      "Checked UTC": "2026-12-20T13:33:29+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DFII10",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:00+00:00",
+      "Checked UTC": "2026-12-20T13:33:29+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/PERMIT",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:29+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/PCEPILFE",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:29+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DFF",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:00+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/MORTGAGE30US",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:05+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/DGS2",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:05+00:00",
+      "Checked UTC": "2026-12-20T13:33:30+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/T5YIFR",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:06+00:00",
+      "Checked UTC": "2026-12-20T13:33:36+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DGS3MO",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:07+00:00",
+      "Checked UTC": "2026-12-20T13:33:37+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/DGS10",
+      "Source": "fred/MORTGAGE30US",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:07+00:00",
+      "Checked UTC": "2026-12-20T13:33:37+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/T10Y2Y",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:08+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/T10Y3M",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:08+00:00",
+      "Checked UTC": "2026-12-20T13:33:37+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DGS30",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:09+00:00",
+      "Checked UTC": "2026-12-20T13:33:39+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/DGS10",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:39+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/DGS2",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:39+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/T10Y3M",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:39+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/THREEFFTP10",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:13+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/A091RC1Q027SBEA",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:14+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/IRLTLT01JPM156N",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:15+00:00",
+      "Checked UTC": "2026-12-20T13:33:44+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/GFDEGDQ188S",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:15+00:00",
+      "Checked UTC": "2026-12-20T13:33:47+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/A091RC1Q027SBEA",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:47+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/IRLTLT01JPM156N",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:48+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/BAMLC0A0CM",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:16+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/DEXJPUS",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:16+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/BAMLH0A0HYM2",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:17+00:00",
+      "Checked UTC": "2026-12-20T13:33:48+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/NFCI",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:19+00:00",
+      "Checked UTC": "2026-12-20T13:33:48+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/BAMLH0A0HYM2",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:48+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/DEXJPUS",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:50+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/STLFSI4",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:22+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/DRSFRMACBS",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:23+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/DRCCLACBS",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:24+00:00",
+      "Checked UTC": "2026-12-20T13:33:53+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DRTSCILM",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:24+00:00",
+      "Checked UTC": "2026-12-20T13:33:56+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/VIXCLS",
+      "Source": "fred/DRCCLACBS",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:25+00:00",
+      "Checked UTC": "2026-12-20T13:33:56+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "fred/TOTLL",
+      "Source": "fred/DRSFRMACBS",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:26+00:00",
+      "Checked UTC": "2026-12-20T13:33:57+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DTWEXBGS",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:27+00:00",
+      "Checked UTC": "2026-12-20T13:33:57+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/DCOILWTICO",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:28+00:00",
+      "Checked UTC": "2026-12-20T13:33:58+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/VIXCLS",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:58+00:00",
+      "Detail": "HTTP 403"
+    },
+    {
+      "Source": "fred/TOTLL",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:33:58+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/PCOPPUSDM",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:32+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "fred/USEPUINDXD",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:33+00:00",
+      "Checked UTC": "2026-12-20T13:34:01+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "fred/ECBDFR",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:04+00:00",
       "Detail": "HTTP 403"
     },
     {
-      "Source": "markets/RSP",
-      "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
-      "Detail": ""
-    },
-    {
-      "Source": "markets/SOXX",
-      "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
-      "Detail": ""
+      "Source": "fred/USEPUINDXD",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
+      "Detail": "HTTP 403"
     },
     {
       "Source": "markets/QQQ",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
-      "Source": "markets/SPY",
+      "Source": "markets/RSP",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
       "Source": "markets/NVDA",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
+      "Detail": ""
+    },
+    {
+      "Source": "markets/SOXX",
+      "Status": "Downloaded",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
       "Source": "markets/MSFT",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
-      "Source": "markets/AMZN",
+      "Source": "markets/SPY",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
-      "Detail": ""
-    },
-    {
-      "Source": "markets/GOOGL",
-      "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
       "Source": "markets/PLTR",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
       "Source": "markets/META",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
+      "Detail": ""
+    },
+    {
+      "Source": "markets/GOOGL",
+      "Status": "Downloaded",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
+      "Detail": ""
+    },
+    {
+      "Source": "markets/AMZN",
+      "Status": "Downloaded",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
     },
     {
       "Source": "markets/ORCL",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": ""
+    },
+    {
+      "Source": "sec/0001326801",
+      "Status": "Fallback",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
+      "Detail": "HTTP 403"
     },
     {
       "Source": "sec/0001018724",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "sec/0000789019",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "sec/0001652044",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:34+00:00",
-      "Detail": "HTTP 403"
-    },
-    {
-      "Source": "sec/0001326801",
-      "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:35+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "sec/0001045810",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:35+00:00",
+      "Checked UTC": "2026-12-20T13:34:06+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "sec/0001341439",
       "Status": "Fallback",
-      "Checked UTC": "2026-12-19T13:24:35+00:00",
+      "Checked UTC": "2026-12-20T13:34:07+00:00",
       "Detail": "HTTP 403"
     },
     {
       "Source": "treasury/debt_to_penny",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:35+00:00",
+      "Checked UTC": "2026-12-20T13:34:07+00:00",
       "Detail": ""
     },
     {
       "Source": "treasury/tic_table3",
       "Status": "Downloaded",
-      "Checked UTC": "2026-12-19T13:24:44+00:00",
+      "Checked UTC": "2026-12-20T13:34:16+00:00",
       "Detail": ""
     }
   ]
